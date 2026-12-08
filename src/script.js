@@ -11,11 +11,11 @@ function createCounter(initialValue = 0) {
   const user = {
     value: initialValue,
     increment() {
-      this.value += 1;
+      this.value ++;
       return this.value
     },
     decrement() {
-      this.value -= 1;
+      this.value --;
       return this.value
     },
     reset() {
